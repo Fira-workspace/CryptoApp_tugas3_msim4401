@@ -122,5 +122,3 @@ Dibuat untuk memenuhi tugas 3 **Pemrograman Berbasis Piranti Bergerak (MSIM4401)
 
 - Email: musfirotus@gmail.com
 - LinkedIn: https://www.linkedin.com/in/musfirotus/
-
-*Last updated: ${new Date().toLocaleDateString('id-ID')}*
